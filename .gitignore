@@ -1,4 +1,6 @@
 .venv/
 __pycache__/
 *.pyc
-dist/
+dist/web/
+dist/_work/
+dist/zhiyisong-regular.ttf
